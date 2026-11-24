@@ -11,6 +11,8 @@
 - git merge ブランチ名 | 統合する
 - git log --oneline --graph --all | 履歴の確認
 - git diff | 変更内容の確認
+- git branch -d ブランチ名 | ブランチの削除
+- git branch -D ブランチ名 | ブランチの強制削除
 - git merge --abort | マージの中止
 - git tag v1.0 | タグ付け
 
