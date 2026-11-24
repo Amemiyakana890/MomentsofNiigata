@@ -106,8 +106,9 @@ footer{
   border-top:1px solid #ddd;
 }
 
-small{
-    font-size: 10px;
+.message small{
+    font-size: 20px;
+    color: #999;
 }
 
 /* アニメーション */
