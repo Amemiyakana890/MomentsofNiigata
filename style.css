@@ -1,0 +1,124 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:"Yu Mincho","Hiragino Mincho ProN",serif;
+  background:#fff;
+  color:#222;
+  line-height:2;
+}
+
+.hero{
+  position:relative;
+  height:100vh;
+  overflow:hidden;
+}
+
+.hero-bg{
+  position:absolute;
+  top:-100px;
+  left:0;
+
+  width:100%;
+  height:120%;
+
+  background:url("images/hero.jpg") center center/cover;
+  z-index:-1;
+  transform:scale(1.15);
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.3);
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1{
+  color:white;
+  font-size:clamp(2rem,5vw,5rem);
+  font-weight:300;
+  letter-spacing:0.1em;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:120px 30px;
+}
+
+.message{
+  text-align:center;
+  font-size:1.5rem;
+}
+
+.categories{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:40px;
+  padding:100px 5%;
+}
+
+.card img{
+  width:100%;
+  height:400px;
+  object-fit:cover;
+}
+
+.card h2{
+  margin-top:20px;
+  font-size:2rem;
+}
+
+.card p{
+  color:#666;
+}
+
+.full-image img{
+  width:100%;
+  height:80vh;
+  object-fit:cover;
+}
+
+.story{
+  max-width:800px;
+  margin:auto;
+  padding:150px 30px;
+  text-align:center;
+}
+
+.story h2{
+  font-size:3rem;
+  margin-bottom:50px;
+  font-weight:300;
+}
+
+footer{
+  padding:60px;
+  text-align:center;
+  border-top:1px solid #ddd;
+}
+
+small{
+    font-size: 10px;
+}
+
+/* アニメーション */
+
+.fade{
+  opacity:0;
+  transform:translateY(50px);
+  transition:1.2s;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
