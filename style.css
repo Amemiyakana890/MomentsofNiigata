@@ -1,13 +1,14 @@
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+:root{
+  --color-text:#222;
+  --color-text-sub:#666;
+  --color-border:#ddd;
+  --color-bg:#fff;
 }
 
 body{
   font-family:"Yu Mincho","Hiragino Mincho ProN",serif;
-  background:#fff;
-  color:#222;
+  background:var(--color-bg);
+  color:var(--color-text);
   line-height:2;
 }
 
@@ -78,7 +79,7 @@ body{
 }
 
 .card p{
-  color:#666;
+  color:var(--color-text-sub);
 }
 
 .full-image img{
@@ -103,12 +104,12 @@ body{
 footer{
   padding:60px;
   text-align:center;
-  border-top:1px solid #ddd;
+  border-top:1px solid var(--color-border);
 }
 
 .message small{
     font-size: 20px;
-    color: #999;
+    color: var(--color-text-sub);
 }
 
 /* アニメーション */
