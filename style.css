@@ -248,3 +248,11 @@ footer{
     font-size:2rem;
   }
 }
+
+@media (prefers-reduced-motion: reduce){
+  .fade{
+    opacity:1;
+    transform:none;
+    transition:none;
+  }
+}
