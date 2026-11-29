@@ -5,11 +5,18 @@
   --color-bg:#fff;
 }
 
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+}
+
 body{
   font-family:"Yu Mincho","Hiragino Mincho ProN",serif;
   background:var(--color-bg);
   color:var(--color-text);
   line-height:2;
+  margin:0;
 }
 
 .hero{
@@ -184,4 +191,60 @@ footer{
 .back-link{
   margin-top:60px;
   text-align:center;
+}
+
+@media (max-width:640px){
+  .hero{
+    height:100svh;
+    min-height:480px;
+  }
+
+  .hero h1{
+    padding:0 20px;
+    font-size:clamp(1.5rem,7vw,2.5rem);
+  }
+
+  .container{
+    padding:80px 24px;
+  }
+
+  .message{
+    font-size:clamp(1.125rem,4vw,1.5rem);
+  }
+
+  .categories{
+    grid-template-columns:1fr;
+    gap:32px;
+    padding:64px 6%;
+  }
+
+  .card img{
+    height:clamp(240px,65vw,360px);
+  }
+
+  .full-image img{
+    height:60vh;
+    min-height:280px;
+  }
+
+  .story{
+    padding:96px 24px;
+  }
+
+  .story h2{
+    font-size:clamp(2rem,8vw,3rem);
+    margin-bottom:32px;
+  }
+
+  footer{
+    padding:40px 20px;
+  }
+
+  .contact{
+    padding:80px 24px;
+  }
+
+  .contact h1{
+    font-size:2rem;
+  }
 }
