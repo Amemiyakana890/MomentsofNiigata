@@ -11,7 +11,7 @@
     <h1>お問い合わせ</h1>
     <p class="contact-lead">ご質問・ご感想など、お気軽にご連絡ください。</p>
 
-    <form action="#" method="post">
+    <form id="contact-form" action="#" method="post">
       <div class="form-group">
         <label for="name">お名前</label>
         <input type="text" id="name" name="name" required>
@@ -29,6 +29,7 @@
 
       <button type="submit">送信する</button>
     </form>
+    <p id="form-status" class="form-status" role="status" hidden></p>
 
     <p class="back-link"><a href="index.html">← トップへ戻る</a></p>
   </main>
@@ -36,5 +37,6 @@
   <footer>
     <p>© Moments of ニイガタ</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>

@@ -29,3 +29,19 @@ if (heroBg && !prefersReducedMotion) {
 
   }, { passive: true });
 }
+
+const contactForm = document.querySelector("#contact-form");
+const formStatus = document.querySelector("#form-status");
+
+if (contactForm && formStatus) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    formStatus.textContent = "入力内容を確認しました。現在は送信機能がないため、内容は送信されていません。";
+    formStatus.hidden = false;
+  });
+
+  contactForm.addEventListener("input", () => {
+    formStatus.textContent = "";
+    formStatus.hidden = true;
+  });
+}

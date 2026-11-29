@@ -188,6 +188,12 @@ footer{
   cursor:pointer;
 }
 
+.form-status{
+  margin:24px 0 0;
+  color:var(--color-text-sub);
+  text-align:center;
+}
+
 .back-link{
   margin-top:60px;
   text-align:center;
