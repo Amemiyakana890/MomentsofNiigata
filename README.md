@@ -28,6 +28,28 @@
 - git show v1.0 | ダグの確認(v1.0の作品を確認)
 - git tag -d v1.0 | タグの削除
 
+# コンフリクトの記録
+
+## 1回目:footer
+
+-場所:index.htmlの <footer> 内、コピーライトの行
+- 原因:main から作った2本のブランチで、同じ行を別々に変更した
+  - feature/footer-year:© 2026 Moments of ニイガタ
+  - feature/footer-credit:© Moments of ニイガタ - 新潟の風景を伝えるミニサイト
+- 経緯:feature/footer-yearを先にマージ(Fast-forward)。次に feature/footer-creditをマージしたところ衝突した
+- 解決方法:両方の内容を合体させ、マーカー(<<<<<<< ======= >>>>>>>)を削除した
+  - © 2026 Moments of ニイガタ - 新潟の風景を伝えるミニサイト
+- 記録:git add index.html → git commit(マージコミット 0473f4b)
+
+## 2回目:title
+
+- 場所:index.html の <title>の行
+- 原因:feature/title-changeを作ったあと、mainでも同じ行を別の内容に変更した
+  - main:新潟ミニサイト - Moments of ニイガタ
+  - feature/title-change:Moments of ニイガタ | 海と山と四季の暮らし
+- 解決方法:VS Code の「入力側の変更を取り込む」で、feature 側を採用した
+- 記録:git add index.html → git commit -m "..."(マージコミット 4e31f77)
+
 ## 学んだこと
 
 - コンフリクト解消時に-mを付けていなかったことで、毎回Vimが開いて戸惑いました。
