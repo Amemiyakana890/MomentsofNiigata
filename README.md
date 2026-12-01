@@ -50,6 +50,23 @@
 - 解決方法:VS Code の「入力側の変更を取り込む」で、feature 側を採用した
 - 記録:git add index.html → git commit -m "..."(マージコミット 4e31f77)
 
+## ブランチ一覧
+
+1	feature/add-gitignore	.gitignore を追加
+2	feature/fix-alt	alt 修正、meta description
+3	feature/css-cleanup	CSS 整理、変数導入
+4	feature/contact-page	お問い合わせページ追加
+5	feature/footer-year	1回目のコンフリクトの一方
+6	feature/footer-credit	1回目のコンフリクトのもう一方
+7	feature/title-change	2回目のコンフリクト
+8	feature/readme	README(2回登場:作成と追記)
+9	feature/test-delete	削除の練習用(-D)
+10	feature/responsive-layout	スマホ向けレイアウト
+11	feature/reduced-motion-support	動きを抑える設定
+12	feature/contact-form-feedback	フォームの改善
+13	feature/ignore-myfile	myfile.md を無視
+14	feature/readme-conflict	README にコンフリクトの記録
+
 ## 学んだこと
 
 - コンフリクト解消時に-mを付けていなかったことで、毎回Vimが開いて戸惑いました。
