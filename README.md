@@ -33,7 +33,7 @@
 ## 1回目:footer
 
 -場所:index.htmlの <footer> 内、コピーライトの行
-- 原因:main から作った2本のブランチで、同じ行を別々に変更した
+-原因:main から作った2本のブランチで、同じ行を別々に変更した
   - feature/footer-year:© 2026 Moments of ニイガタ
   - feature/footer-credit:© Moments of ニイガタ - 新潟の風景を伝えるミニサイト
 - 経緯:feature/footer-yearを先にマージ(Fast-forward)。次に feature/footer-creditをマージしたところ衝突した
